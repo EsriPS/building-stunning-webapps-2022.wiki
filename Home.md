@@ -7,3 +7,10 @@
 
 ### Access Figma Course Project
 `https://www.figma.com/file/EKY02x4DIXErYrTtlyZ0iM/Stunning-Web-Apps?node-id=10%3A110`
+
+### Wifi
+
+Network: EsriUC2022
+
+
+Password: EsriEvents2022
